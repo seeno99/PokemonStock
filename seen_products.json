@@ -400,7 +400,7 @@
     "9089364885742": false,
     "8727125229806": false,
     "9089365508334": false,
-    "9061537972462": false,
+    "9061537972462": true,
     "9079877009646": false,
     "9136666149102": false,
     "8597699723502": false,
@@ -4549,7 +4549,10 @@
     "https://collect.thegamecollection.net/collections/pokemon-tcg-build-battle-box-kit": true,
     "https://collect.thegamecollection.net/collections/pokemon-tcg-single-cards": true,
     "https://collect.thegamecollection.net/collections/pokemon-graded-cards": true,
-    "https://collect.thegamecollection.net/collections/pokemon-tcg-art-set-art-bundle-sleeved-booster-pack": true
+    "https://collect.thegamecollection.net/collections/pokemon-tcg-art-set-art-bundle-sleeved-booster-pack": true,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-forces-tin-darkrai": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-forces-tin-zeraora": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-forces-tin-1-at-random": false
   },
   "Zatu Games": {
     "15479274799482": true,
@@ -5034,7 +5037,23 @@
     "16288245383546": true,
     "16288248594810": true,
     "16288246399354": true,
-    "16119834050938": true
+    "16119834050938": true,
+    "15430215696762": true,
+    "15430214943098": true,
+    "16109687964026": true,
+    "16138504536442": true,
+    "15430266913146": true,
+    "16199527858554": true,
+    "15637702803834": true,
+    "16120344936826": true,
+    "15637702771066": true,
+    "16254932287866": true,
+    "16254932222330": true,
+    "16109687865722": true,
+    "16120345035130": true,
+    "16109687603578": true,
+    "15637703131514": true,
+    "15637703164282": true
   },
   "Incom Gaming": {
     "https://www.incomgaming.co.uk/products/pokemon-tcg-slashing-legends-ex-tin": false,
