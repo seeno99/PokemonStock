@@ -3624,7 +3624,7 @@
     "16137007858045": true,
     "16137007726973": true,
     "16137007628669": true,
-    "16137007530365": true,
+    "16137007530365": false,
     "16137007366525": true,
     "16137007268221": false,
     "16137007137149": true,
@@ -4384,7 +4384,11 @@
     "https://www.darksphere.co.ukp.php?p=154513": true,
     "https://www.darksphere.co.ukp.php?p=154514": true,
     "https://www.darksphere.co.ukp.php?p=154516": true,
-    "https://www.darksphere.co.ukc.php?c=2532": true
+    "https://www.darksphere.co.ukc.php?c=2532": true,
+    "https://www.darksphere.co.ukp.php?p=166617": true,
+    "https://www.darksphere.co.ukp.php?p=176022": true,
+    "https://www.darksphere.co.ukp.php?p=176024": true,
+    "https://www.darksphere.co.ukp.php?p=176023": true
   },
   "JET Cards": {},
   "Spellbound Games": {
@@ -4560,7 +4564,10 @@
     "https://collect.thegamecollection.net/products/pokemon-tcg-mega-forces-tin-zeraora": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-mega-forces-tin-1-at-random": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection": false,
-    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-delta-reign-3-pack-blister": false
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-delta-reign-3-pack-blister": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-sword-shield-astral-radiance-build-battle-stadium": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-scarlet-violet-10-5-black-bolt-tech-sticker-collection-reuniclus": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-terapagos-ex-ultra-premium-collection": false
   },
   "Zatu Games": {
     "15479274799482": true,
@@ -5086,7 +5093,8 @@
     "15430892749178": true,
     "15430894911866": true,
     "15430459228538": true,
-    "15430233817466": true
+    "15430233817466": true,
+    "16119834280314": true
   },
   "Incom Gaming": {
     "https://www.incomgaming.co.uk/products/pokemon-tcg-slashing-legends-ex-tin": false,
