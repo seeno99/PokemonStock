@@ -3502,7 +3502,7 @@
     "16111818703229": false,
     "16111818670461": false,
     "16112053682557": true,
-    "16112050831741": true,
+    "16112050831741": false,
     "16115333693821": false,
     "16115328876925": false,
     "16115318882685": false,
@@ -3527,7 +3527,7 @@
     "16135811137917": true,
     "16135677280637": true,
     "16135677051261": true,
-    "16135851508093": true,
+    "16135851508093": false,
     "16137016443261": false,
     "16137016410493": true,
     "16137016377725": false,
@@ -3555,7 +3555,7 @@
     "16137014247805": true,
     "16137014149501": false,
     "16137014083965": true,
-    "16137013952893": true,
+    "16137013952893": false,
     "16137013854589": true,
     "16137013592445": false,
     "16137013559677": false,
@@ -3594,7 +3594,7 @@
     "16137010938237": true,
     "16137010839933": true,
     "16137010708861": true,
-    "16137010512253": true,
+    "16137010512253": false,
     "16137010348413": true,
     "16137010217341": true,
     "16137010119037": true,
@@ -3647,7 +3647,9 @@
     "16139897733501": false,
     "16139897209213": false,
     "16139896422781": false,
-    "16144440754557": true
+    "16144440754557": true,
+    "16145750262141": true,
+    "16145716347261": true
   },
   "Titan Cards": {
     "8605574234442": false,
@@ -4389,7 +4391,11 @@
     "https://www.darksphere.co.ukp.php?p=166617": true,
     "https://www.darksphere.co.ukp.php?p=176022": true,
     "https://www.darksphere.co.ukp.php?p=176024": true,
-    "https://www.darksphere.co.ukp.php?p=176023": true
+    "https://www.darksphere.co.ukp.php?p=176023": true,
+    "https://www.darksphere.co.ukp.php?p=143020": true,
+    "https://www.darksphere.co.ukp.php?p=143019": true,
+    "https://www.darksphere.co.ukp.php?p=143018": true,
+    "https://www.darksphere.co.ukp.php?p=143017": true
   },
   "JET Cards": {},
   "Spellbound Games": {
@@ -4568,7 +4574,8 @@
     "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-delta-reign-3-pack-blister": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-sword-shield-astral-radiance-build-battle-stadium": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-scarlet-violet-10-5-black-bolt-tech-sticker-collection-reuniclus": false,
-    "https://collect.thegamecollection.net/products/pokemon-tcg-terapagos-ex-ultra-premium-collection": false
+    "https://collect.thegamecollection.net/products/pokemon-tcg-terapagos-ex-ultra-premium-collection": false,
+    "https://collect.thegamecollection.net/collections/pokemon-tcg-flowing-fists": true
   },
   "Zatu Games": {
     "15479274799482": true,
