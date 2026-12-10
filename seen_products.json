@@ -850,7 +850,10 @@
     "https://www.chaoscards.co.uk/prod/japanese-pokemon/pokemon-terastal-festival-ex-booster-pack-10-cards": false,
     "https://www.chaoscards.co.uk/prod/pokemon-1/pokemon-mega-forces-random-tin": false,
     "https://www.chaoscards.co.uk/prod/other-pokemon/pokemon-mega-evolution-chaos-rising-premium-checklane-blister-pawmot": false,
-    "https://www.chaoscards.co.uk/prod/other-pokemon/pokemon-mega-evolution-chaos-rising-premium-checklane-blister-flygon": false
+    "https://www.chaoscards.co.uk/prod/other-pokemon/pokemon-mega-evolution-chaos-rising-premium-checklane-blister-flygon": false,
+    "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-pikachu-ex-tin": false,
+    "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-eevee-ex-tin": false,
+    "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-rayquaza-ex-tin": false
   },
   "Element Games": {},
   "TCGShopUK": {
@@ -3510,7 +3513,7 @@
     "16111818703229": false,
     "16111818670461": false,
     "16112053682557": true,
-    "16112050831741": false,
+    "16112050831741": true,
     "16115333693821": false,
     "16115328876925": false,
     "16115318882685": false,
@@ -4051,7 +4054,8 @@
     "https://packratt.co.uk/pokemon/english/me06": false,
     "https://packratt.co.uk/products/pokemon-battle-region-japanese-booster-pack": false,
     "https://packratt.co.uk/products/pokemon-ancient-roar-japanese-booster-pack": false,
-    "https://packratt.co.uk/pokemon/english/graded": false
+    "https://packratt.co.uk/pokemon/english/graded": false,
+    "https://packratt.co.uk/products/ultra-pro-playmat-mew-mythical-foil-pokemon": false
   },
   "Wayland Games": {},
   "Firestorm Games": {
