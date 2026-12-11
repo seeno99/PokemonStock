@@ -627,7 +627,7 @@
     "9207183442158": false,
     "9201415651566": false,
     "9201394286830": false,
-    "9201372692718": true,
+    "9201372692718": false,
     "9180416213230": false,
     "9171401572590": false,
     "9162385031406": false,
@@ -4589,7 +4589,8 @@
     "https://collect.thegamecollection.net/products/pokemon-tcg-sword-shield-astral-radiance-build-battle-stadium": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-scarlet-violet-10-5-black-bolt-tech-sticker-collection-reuniclus": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-terapagos-ex-ultra-premium-collection": false,
-    "https://collect.thegamecollection.net/collections/pokemon-tcg-flowing-fists": true
+    "https://collect.thegamecollection.net/collections/pokemon-tcg-flowing-fists": true,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-phantasmal-flames-booster-box-x36-packs-cdu": false
   },
   "Zatu Games": {
     "15479274799482": true,
