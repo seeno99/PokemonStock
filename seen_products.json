@@ -607,11 +607,11 @@
     "9512642838766": false,
     "9512595357934": false,
     "9512590770414": false,
-    "9451949850862": true,
+    "9451949850862": false,
     "9412097573102": false,
     "9411666215150": false,
     "9356397412590": false,
-    "9321525706990": false,
+    "9321525706990": true,
     "9310512120046": false,
     "9301052031214": false,
     "9301017723118": false,
@@ -3340,7 +3340,7 @@
     "16101150163325": true,
     "16101149933949": true,
     "16101149671805": false,
-    "16101149442429": true,
+    "16101149442429": false,
     "16101149278589": true,
     "16101149114749": false,
     "16101149081981": true,
@@ -3674,7 +3674,7 @@
     "16153671434621": true,
     "16153670254973": true,
     "16153669337469": true,
-    "16153665569149": true,
+    "16153665569149": false,
     "16153663373693": true,
     "16153661112701": true,
     "16153660391805": true,
@@ -3682,7 +3682,11 @@
     "16153655050621": true,
     "16153654165885": false,
     "16153653117309": true,
-    "16153648726397": true
+    "16153648726397": true,
+    "16157471080829": true,
+    "16157470359933": true,
+    "16157469737341": true,
+    "16157468426621": true
   },
   "Titan Cards": {
     "8605574234442": false,
@@ -4077,7 +4081,12 @@
     "https://packratt.co.uk/pokemon/english/graded": false,
     "https://packratt.co.uk/products/ultra-pro-playmat-mew-mythical-foil-pokemon": false,
     "https://packratt.co.uk/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon-japanese": false,
-    "https://packratt.co.uk/products/pokemon-aura-seeker-japanese-booster-pack": false
+    "https://packratt.co.uk/products/pokemon-aura-seeker-japanese-booster-pack": false,
+    "https://packratt.co.uk/products/pokemon-japanese-pikachu-30th-celebration-card-bundle-x8": false,
+    "https://packratt.co.uk/products/pokemon-japanese-art-rare-card-bundle-x10-fletchinder-ambipom-snorunt": false,
+    "https://packratt.co.uk/products/pokemon-japanese-art-rare-card-bundle-x10-pidgeotto-feebas-togekiss": false,
+    "https://packratt.co.uk/products/pokemon-japanese-art-rare-card-bundle-x10-wigglytuff-dewgong-steelix": false,
+    "https://packratt.co.uk/products/pokemon-japanese-art-rare-card-bundle-x10-mienshao-charcadet-snorunt": false
   },
   "Wayland Games": {},
   "Firestorm Games": {
@@ -4277,7 +4286,8 @@
     "https://www.firestormgames.co.uk/pokemon-mens-adjustable-cap-pikachu-number-logo": false,
     "https://www.firestormgames.co.uk/pokemon-lucario-mens-adjustable-cap": false,
     "https://www.firestormgames.co.uk/pokemon-jigglypuff-adjustable-cap": false,
-    "https://www.firestormgames.co.uk/pokemon-lillie-and-clefairy-9-pocket-pro-binder": false
+    "https://www.firestormgames.co.uk/pokemon-lillie-and-clefairy-9-pocket-pro-binder": false,
+    "https://www.firestormgames.co.uk/pokemon-lillie-and-clefairy-alcove-tower-deck-box": false
   },
   "TCG and Games": {},
   "Travelling Man": {
