@@ -853,7 +853,8 @@
     "https://www.chaoscards.co.uk/prod/other-pokemon/pokemon-mega-evolution-chaos-rising-premium-checklane-blister-flygon": false,
     "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-pikachu-ex-tin": false,
     "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-eevee-ex-tin": false,
-    "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-rayquaza-ex-tin": false
+    "https://www.chaoscards.co.uk/prod/gift-tins-pokemon/pokemon-heroic-charge-rayquaza-ex-tin": false,
+    "https://www.chaoscards.co.uk/prod/other-pokemon/pokemon-mega-evolution-pitch-black-premium-checklane-blister-gengar": false
   },
   "Element Games": {},
   "TCGShopUK": {
@@ -3304,7 +3305,7 @@
     "16101157273981": false,
     "16101157077373": false,
     "16101156913533": false,
-    "16101156716925": true,
+    "16101156716925": false,
     "16101156553085": false,
     "16101156323709": true,
     "16101156159869": false,
@@ -3664,7 +3665,7 @@
     "16146809553277": false,
     "16146799559037": true,
     "16153644925309": true,
-    "16153637683581": true,
+    "16153637683581": false,
     "16153728221565": true,
     "16153726779773": true,
     "16153676022141": true,
@@ -4431,7 +4432,8 @@
     "https://www.darksphere.co.ukp.php?p=143020": true,
     "https://www.darksphere.co.ukp.php?p=143019": true,
     "https://www.darksphere.co.ukp.php?p=143018": true,
-    "https://www.darksphere.co.ukp.php?p=143017": true
+    "https://www.darksphere.co.ukp.php?p=143017": true,
+    "https://www.darksphere.co.ukp.php?p=142933": true
   },
   "JET Cards": {},
   "Spellbound Games": {
