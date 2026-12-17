@@ -3513,7 +3513,7 @@
     "16111818834301": false,
     "16111818703229": false,
     "16111818670461": false,
-    "16112053682557": true,
+    "16112053682557": false,
     "16112050831741": true,
     "16115333693821": false,
     "16115328876925": false,
@@ -3686,7 +3686,8 @@
     "16157471080829": true,
     "16157470359933": true,
     "16157469737341": true,
-    "16157468426621": true
+    "16157468426621": true,
+    "16159843418493": true
   },
   "Titan Cards": {
     "8605574234442": false,
@@ -4386,7 +4387,9 @@
     "https://travellingman.com/products/ultra-pro-pokemon-tcg-9-pocket-pro-binder-lillie-and-clefairy": true,
     "https://travellingman.com/products/ultra-pro-pokemon-tcg-alcove-tower-deck-box-lillie-and-clefairy": true,
     "https://travellingman.com/products/pokemon-tcg-mega-evolution-delta-reign-4-pocket-portfolio": true,
-    "https://travellingman.com/products/pokemon-tcg-mega-evolution-delta-reign-9-pocket-portfolio": true
+    "https://travellingman.com/products/pokemon-tcg-mega-evolution-delta-reign-9-pocket-portfolio": true,
+    "https://travellingman.com/products/pokemon-tcg-japanese-aura-seeker-m7-booster-pack": true,
+    "https://travellingman.com/products/pokemon-tcg-chinese-gem-pack-vol-7-cbb7c-booster-pack": true
   },
   "Dark Sphere": {
     "https://www.darksphere.co.ukp.php?p=157456": true,
