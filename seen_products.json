@@ -1143,7 +1143,8 @@
     "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product/indonesian-products": true,
     "https://magicmadhouse.co.uk/pokemon/pokemon-repacks/pokemon-booster-repack": true,
     "https://magicmadhouse.co.uk/pokemon/pokemon-repacks/pokemon-card-repack": true,
-    "https://magicmadhouse.co.uk/pokemon/pokemon-repacks/pokemon-gifting-bundle": true
+    "https://magicmadhouse.co.uk/pokemon/pokemon-repacks/pokemon-gifting-bundle": true,
+    "https://magicmadhouse.co.uk/boxing-day/pokemon": true
   },
   "Total Cards": {
     "15999089869181": false,
@@ -3770,7 +3771,7 @@
     "16162816065917": true,
     "16162801189245": false,
     "16162801090941": false,
-    "16162800468349": true,
+    "16162800468349": false,
     "16162796175741": true,
     "16162785329533": true,
     "16162780774781": false,
@@ -4733,7 +4734,8 @@
     "https://collect.thegamecollection.net/collections/pokemon-tcg-flowing-fists": true,
     "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-phantasmal-flames-booster-box-x36-packs-cdu": false,
     "https://collect.thegamecollection.net/products/pokemon-tcg-ex-box-30th-celebration-assortment-random": false,
-    "https://collect.thegamecollection.net/products/pokemon-tcg-aura-seeker-booster-box-jp": false
+    "https://collect.thegamecollection.net/products/pokemon-tcg-aura-seeker-booster-box-jp": false,
+    "https://collect.thegamecollection.net/products/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-zorua-cramorant": false
   },
   "Zatu Games": {
     "15479274799482": true,
